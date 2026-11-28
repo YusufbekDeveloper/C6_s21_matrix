@@ -1,7 +1,7 @@
 #include <math.h>
 
 #include "../s21_matrix.h"
-int s21_eq_matrix(matrix_t *A, matrix_t *B) {
+int s21_eq_matrix(matrix_t* A, matrix_t* B) {
   int result = SUCCESS;
   if (A == NULL || B == NULL) {
     result = FAILURE;

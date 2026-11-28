@@ -1,13 +1,13 @@
 #include <stdlib.h>
 
 #include "../s21_matrix.h"
-int s21_create_matrix(int rows, int columns, matrix_t *result) {
+int s21_create_matrix(int rows, int columns, matrix_t* result) {
   if (rows <= 0 || columns <= 0 || result == NULL) return INCORRECT;
 
   int error_code = OK;
   result->rows = rows;
   result->columns = columns;
-  result->matrix = malloc(rows * sizeof(double *));
+  result->matrix = malloc(rows * sizeof(double*));
 
   if (result->matrix != NULL) {
     for (int i = 0; error_code == 0 && i < rows; i++) {

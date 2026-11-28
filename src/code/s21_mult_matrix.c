@@ -1,6 +1,6 @@
 #include "../s21_matrix.h"
 
-int s21_mult_matrix(matrix_t *A, matrix_t *B, matrix_t *result) {
+int s21_mult_matrix(matrix_t* A, matrix_t* B, matrix_t* result) {
   int error_code = OK;
   if (A == NULL || B == NULL || A->matrix == NULL || B->matrix == NULL) {
     error_code = INCORRECT;

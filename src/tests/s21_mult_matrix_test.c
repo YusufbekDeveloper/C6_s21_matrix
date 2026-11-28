@@ -156,16 +156,16 @@ START_TEST(mult_2x3_and_3x2) {
 }
 END_TEST
 
-Suite *s21_mult_matrix_suite(void) {
-  Suite *s = suite_create("s21_mult_matrix");
+Suite* s21_mult_matrix_suite(void) {
+  Suite* s = suite_create("s21_mult_matrix");
 
-  TCase *tc_errors = tcase_create("errors");
+  TCase* tc_errors = tcase_create("errors");
   tcase_add_test(tc_errors, mult_null_A);
   tcase_add_test(tc_errors, mult_null_B);
   tcase_add_test(tc_errors, mult_null_matrix_pointer);
   tcase_add_test(tc_errors, mult_incompatible_sizes);
 
-  TCase *tc_valid = tcase_create("valid");
+  TCase* tc_valid = tcase_create("valid");
   tcase_add_test(tc_valid, mult_1x1);
   tcase_add_test(tc_valid, mult_2x2);
   tcase_add_test(tc_valid, mult_2x3_and_3x2);

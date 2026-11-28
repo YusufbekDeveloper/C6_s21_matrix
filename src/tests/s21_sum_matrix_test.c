@@ -64,10 +64,10 @@ START_TEST(sum_matrix_null_matrix_inside) {
 }
 END_TEST
 
-Suite *s21_sum_matrix_suite(void) {
-  Suite *s = suite_create("s21_sum_matrix");
+Suite* s21_sum_matrix_suite(void) {
+  Suite* s = suite_create("s21_sum_matrix");
 
-  TCase *tcase_sum_matrix = tcase_create("sum_matrix");
+  TCase* tcase_sum_matrix = tcase_create("sum_matrix");
   tcase_add_test(tcase_sum_matrix, sum_matrix_valid);
   tcase_add_test(tcase_sum_matrix, sum_matrix_size_mismatch);
   tcase_add_test(tcase_sum_matrix, sum_matrix_null_pointers);

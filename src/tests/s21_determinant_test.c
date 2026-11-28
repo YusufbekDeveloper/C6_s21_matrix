@@ -144,15 +144,15 @@ START_TEST(det_singular_matrix) {
 }
 END_TEST
 
-Suite *s21_determinant_suite(void) {
-  Suite *s = suite_create("s21_determinant");
+Suite* s21_determinant_suite(void) {
+  Suite* s = suite_create("s21_determinant");
 
-  TCase *tc_errors = tcase_create("errors");
+  TCase* tc_errors = tcase_create("errors");
   tcase_add_test(tc_errors, det_null_matrix_pointer);
   tcase_add_test(tc_errors, det_null_inner_pointer);
   tcase_add_test(tc_errors, det_not_square);
 
-  TCase *tc_correct = tcase_create("correctness");
+  TCase* tc_correct = tcase_create("correctness");
   tcase_add_test(tc_correct, det_1x1);
   tcase_add_test(tc_correct, det_2x2);
   tcase_add_test(tc_correct, det_3x3);

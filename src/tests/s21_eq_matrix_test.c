@@ -158,16 +158,16 @@ START_TEST(eq_negative_values) {
 }
 END_TEST
 
-Suite *s21_eq_matrix_suite(void) {
-  Suite *s = suite_create("s21_eq_matrix");
+Suite* s21_eq_matrix_suite(void) {
+  Suite* s = suite_create("s21_eq_matrix");
 
-  TCase *tc_errors = tcase_create("errors");
+  TCase* tc_errors = tcase_create("errors");
   tcase_add_test(tc_errors, eq_null_A);
   tcase_add_test(tc_errors, eq_null_B);
   tcase_add_test(tc_errors, eq_size_mismatch_rows);
   tcase_add_test(tc_errors, eq_size_mismatch_columns);
 
-  TCase *tc_ok = tcase_create("correctness");
+  TCase* tc_ok = tcase_create("correctness");
   tcase_add_test(tc_ok, eq_identical_matrix);
   tcase_add_test(tc_ok, eq_different_values);
   tcase_add_test(tc_ok, eq_eps_tolerance);

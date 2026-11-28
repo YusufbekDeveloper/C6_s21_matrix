@@ -58,10 +58,10 @@ START_TEST(calc_complements_1x1) {
 }
 END_TEST
 
-Suite *s21_calc_components_suite(void) {
-  Suite *s = suite_create("s21_minor_and_complements");
+Suite* s21_calc_components_suite(void) {
+  Suite* s = suite_create("s21_minor_and_complements");
 
-  TCase *tc_complements = tcase_create("calc_complements");
+  TCase* tc_complements = tcase_create("calc_complements");
   tcase_add_test(tc_complements, calc_complements_valid);
   tcase_add_test(tc_complements, calc_complements_invalid_matrix);
   tcase_add_test(tc_complements, calc_complements_non_square);

@@ -83,9 +83,9 @@ START_TEST(test_transpose_square_matrix) {
 }
 END_TEST
 
-Suite *s21_transpose_suite(void) {
-  Suite *s;
-  TCase *tc;
+Suite* s21_transpose_suite(void) {
+  Suite* s;
+  TCase* tc;
 
   s = suite_create("s21_transpose");
   tc = tcase_create("core");

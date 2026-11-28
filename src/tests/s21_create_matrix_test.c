@@ -38,10 +38,10 @@ START_TEST(create_matrix_null_pointer) {
 }
 END_TEST
 
-Suite *s21_create_matrix_suite(void) {
-  Suite *s = suite_create("s21_create_matrix");
+Suite* s21_create_matrix_suite(void) {
+  Suite* s = suite_create("s21_create_matrix");
 
-  TCase *tcase_create_matrix = tcase_create("create_matrix");
+  TCase* tcase_create_matrix = tcase_create("create_matrix");
   tcase_add_test(tcase_create_matrix, create_matrix_valid);
   tcase_add_test(tcase_create_matrix, create_matrix_invalid_size);
   tcase_add_test(tcase_create_matrix, create_matrix_null_pointer);

@@ -64,10 +64,10 @@ START_TEST(sub_matrix_null_matrix_inside) {
 }
 END_TEST
 
-Suite *s21_sub_matrix_suite(void) {
-  Suite *s = suite_create("s21_sub_matrix");
+Suite* s21_sub_matrix_suite(void) {
+  Suite* s = suite_create("s21_sub_matrix");
 
-  TCase *tcase_sub_matrix = tcase_create("sub_matrix");
+  TCase* tcase_sub_matrix = tcase_create("sub_matrix");
   tcase_add_test(tcase_sub_matrix, sub_matrix_valid);
   tcase_add_test(tcase_sub_matrix, sub_matrix_size_mismatch);
   tcase_add_test(tcase_sub_matrix, sub_matrix_null_pointers);

@@ -572,10 +572,10 @@ START_TEST(inverse_permutation_matrix) {
 }
 END_TEST
 
-Suite *s21_inverse_matrix_suite(void) {
-  Suite *s = suite_create("s21_inverse_matrix");
+Suite* s21_inverse_matrix_suite(void) {
+  Suite* s = suite_create("s21_inverse_matrix");
 
-  TCase *tc = tcase_create("inverse");
+  TCase* tc = tcase_create("inverse");
   tcase_add_test(tc, inverse_1);
   tcase_add_test(tc, inverse_2);
   tcase_add_test(tc, inverse_3);

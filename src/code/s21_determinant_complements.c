@@ -2,7 +2,7 @@
 
 #include "../s21_matrix.h"
 
-void calc_minor(matrix_t *A, matrix_t *minor, int skip_row, int skip_col,
+void calc_minor(matrix_t* A, matrix_t* minor, int skip_row, int skip_col,
                 int size) {
   int x = 0;
   for (int i = 0; i < size; i++) {
@@ -20,7 +20,7 @@ void calc_minor(matrix_t *A, matrix_t *minor, int skip_row, int skip_col,
   }
 }
 
-double calc_determinant(matrix_t *A, int size) {
+double calc_determinant(matrix_t* A, int size) {
   if (size == 1) return A->matrix[0][0];
   double result = 0;
   int sign = 1;
@@ -35,7 +35,7 @@ double calc_determinant(matrix_t *A, int size) {
   return result;
 }
 
-int s21_determinant(matrix_t *A, double *result) {
+int s21_determinant(matrix_t* A, double* result) {
   // eliminate to get diagonal matrix, then just multiply diagonal elements to
   // get determinanat
   int error_code = OK;
@@ -49,7 +49,7 @@ int s21_determinant(matrix_t *A, double *result) {
   return error_code;
 }
 
-int s21_calc_complements(matrix_t *A, matrix_t *result) {
+int s21_calc_complements(matrix_t* A, matrix_t* result) {
   int error_code = OK;
   if (A == NULL || A->matrix == NULL) {
     error_code = INCORRECT;

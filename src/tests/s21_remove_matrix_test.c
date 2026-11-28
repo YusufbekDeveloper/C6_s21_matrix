@@ -33,10 +33,10 @@ END_TEST
 START_TEST(remove_matrix_null_pointer) { s21_remove_matrix(NULL); }
 END_TEST
 
-Suite *s21_remove_matrix_suite(void) {
-  Suite *s = suite_create("s21_remove_matrix");
+Suite* s21_remove_matrix_suite(void) {
+  Suite* s = suite_create("s21_remove_matrix");
 
-  TCase *tcase_remove_matrix = tcase_create("remove_matrix");
+  TCase* tcase_remove_matrix = tcase_create("remove_matrix");
   tcase_add_test(tcase_remove_matrix, remove_matrix_valid);
   tcase_add_test(tcase_remove_matrix, remove_matrix_null_matrix);
   tcase_add_test(tcase_remove_matrix, remove_matrix_null_pointer);

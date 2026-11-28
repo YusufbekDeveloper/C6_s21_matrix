@@ -67,10 +67,10 @@ START_TEST(mult_number_null_pointer) {
 }
 END_TEST
 
-Suite *s21_mult_number_suite(void) {
-  Suite *s = suite_create("s21_mult_number");
+Suite* s21_mult_number_suite(void) {
+  Suite* s = suite_create("s21_mult_number");
 
-  TCase *tcase_mult_number = tcase_create("mult_number");
+  TCase* tcase_mult_number = tcase_create("mult_number");
   tcase_add_test(tcase_mult_number, mult_number_valid);
   tcase_add_test(tcase_mult_number, mult_number_zero);
   tcase_add_test(tcase_mult_number, mult_number_null_matrix);

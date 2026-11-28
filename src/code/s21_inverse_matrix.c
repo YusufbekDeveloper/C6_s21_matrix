@@ -1,6 +1,6 @@
 #include "../s21_matrix.h"
 
-int s21_inverse_matrix(matrix_t *A, matrix_t *result) {
+int s21_inverse_matrix(matrix_t* A, matrix_t* result) {
   int exit_status = OK;
   if (A != NULL && result != NULL && A->rows > 0 && A->columns > 0) {
     double det = 0;
